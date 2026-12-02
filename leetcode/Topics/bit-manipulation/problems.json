@@ -5,8 +5,28 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-10-31T13:28:09.235Z",
+  "updatedAt": "2026-12-02T18:06:42.521Z",
   "problems": [
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "leetcode/0078-subsets/",
+      "readmePath": "leetcode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0078-subsets.py",
+          "path": "leetcode/0078-subsets/0078-subsets.py",
+          "sha": "0e1c12c57fbec4245761da74f4b1578f69f79b9c",
+          "lastSyncedAt": "2026-12-02T18:06:42.521Z"
+        }
+      ]
+    },
     {
       "frontendId": "268",
       "title": "Missing Number",
