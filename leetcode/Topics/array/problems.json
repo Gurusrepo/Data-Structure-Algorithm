@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T17:43:02.395Z",
+  "updatedAt": "2026-12-02T18:06:42.521Z",
   "problems": [
     {
       "frontendId": "1",
@@ -304,6 +304,26 @@
           "path": "leetcode/0075-sort-colors/0075-sort-colors.py",
           "sha": "50f1f4e70a317feb5ac83d0c4353577f415705c7",
           "lastSyncedAt": "2026-10-31T13:28:25.090Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "78",
+      "title": "Subsets",
+      "slug": "subsets",
+      "problemName": "0078-subsets",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/subsets/",
+      "folderPath": "leetcode/0078-subsets/",
+      "readmePath": "leetcode/0078-subsets/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0078-subsets.py",
+          "path": "leetcode/0078-subsets/0078-subsets.py",
+          "sha": "0e1c12c57fbec4245761da74f4b1578f69f79b9c",
+          "lastSyncedAt": "2026-12-02T18:06:42.521Z"
         }
       ]
     },
