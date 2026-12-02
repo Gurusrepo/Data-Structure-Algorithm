@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-01T16:34:21.128Z",
+  "updatedAt": "2026-12-02T17:43:02.395Z",
   "problems": [
     {
       "frontendId": "1",
@@ -204,6 +204,26 @@
           "path": "leetcode/0042-trapping-rain-water/0042-trapping-rain-water.py",
           "sha": "90b75adcb1e5d6fbcad5d84050af546476b720e2",
           "lastSyncedAt": "2026-10-31T13:25:47.318Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "46",
+      "title": "Permutations",
+      "slug": "permutations",
+      "problemName": "0046-permutations",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations/",
+      "folderPath": "leetcode/0046-permutations/",
+      "readmePath": "leetcode/0046-permutations/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0046-permutations.py",
+          "path": "leetcode/0046-permutations/0046-permutations.py",
+          "sha": "600cf19d78aef1eae5970126db105d2b0eef3d21",
+          "lastSyncedAt": "2026-12-02T17:43:02.395Z"
         }
       ]
     },
