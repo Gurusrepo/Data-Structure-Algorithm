@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-11-28T18:34:44.132Z",
+  "updatedAt": "2026-12-05T17:31:20.724Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,26 @@
           "path": "leetcode/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.py",
           "sha": "d6407c5eebddabc46f3f58fa583d4ed5cb1cffe6",
           "lastSyncedAt": "2026-11-28T18:34:44.132Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "leetcode/0037-sudoku-solver/",
+      "readmePath": "leetcode/0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0037-sudoku-solver.py",
+          "path": "leetcode/0037-sudoku-solver/0037-sudoku-solver.py",
+          "sha": "b622cb5f918ecc745f1d2d3471104024d190f98a",
+          "lastSyncedAt": "2026-12-05T17:31:20.724Z"
         }
       ]
     },
