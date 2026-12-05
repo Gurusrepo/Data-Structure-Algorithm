@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-02T18:06:42.521Z",
+  "updatedAt": "2026-12-05T17:31:20.724Z",
   "problems": [
     {
       "frontendId": "1",
@@ -164,6 +164,26 @@
           "path": "leetcode/0034-find-first-and-last-position-of-element-in-sorted-array/0034-find-first-and-last-position-of-element-in-sorted-array.py",
           "sha": "b6e81f9817a1005f6ce8d3706e70ecec80f4f94a",
           "lastSyncedAt": "2026-10-31T13:24:43.523Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "37",
+      "title": "Sudoku Solver",
+      "slug": "sudoku-solver",
+      "problemName": "0037-sudoku-solver",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/sudoku-solver/",
+      "folderPath": "leetcode/0037-sudoku-solver/",
+      "readmePath": "leetcode/0037-sudoku-solver/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0037-sudoku-solver.py",
+          "path": "leetcode/0037-sudoku-solver/0037-sudoku-solver.py",
+          "sha": "b622cb5f918ecc745f1d2d3471104024d190f98a",
+          "lastSyncedAt": "2026-12-05T17:31:20.724Z"
         }
       ]
     },
