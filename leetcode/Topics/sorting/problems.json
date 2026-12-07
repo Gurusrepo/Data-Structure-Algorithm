@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-31T13:28:25.090Z",
+  "updatedAt": "2026-12-07T16:48:57.544Z",
   "problems": [
     {
       "frontendId": "15",
@@ -164,6 +164,26 @@
           "path": "leetcode/0442-find-all-duplicates-in-an-array/0442-find-all-duplicates-in-an-array.py",
           "sha": "707e3d0a3b34990f6a488534251dc72973db08c9",
           "lastSyncedAt": "2026-10-31T13:28:00.389Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "leetcode/0973-k-closest-points-to-origin/",
+      "readmePath": "leetcode/0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0973-k-closest-points-to-origin.py",
+          "path": "leetcode/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.py",
+          "sha": "e442d574517e7ee6dbd996a88a1fd60cd476d1dc",
+          "lastSyncedAt": "2026-12-07T16:48:57.544Z"
         }
       ]
     },
