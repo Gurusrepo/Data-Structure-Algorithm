@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:50:03.795Z",
+  "updatedAt": "2026-12-07T16:48:57.544Z",
   "problems": [
     {
       "frontendId": "1",
@@ -812,6 +812,26 @@
           "path": "leetcode/0739-daily-temperatures/0739-daily-temperatures.py",
           "sha": "2abec18c578dc096f84f3fa7369506416c1633d2",
           "lastSyncedAt": "2026-10-31T13:24:05.722Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "leetcode/0973-k-closest-points-to-origin/",
+      "readmePath": "leetcode/0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0973-k-closest-points-to-origin.py",
+          "path": "leetcode/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.py",
+          "sha": "e442d574517e7ee6dbd996a88a1fd60cd476d1dc",
+          "lastSyncedAt": "2026-12-07T16:48:57.544Z"
         }
       ]
     },
