@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-07T16:48:57.544Z",
+  "updatedAt": "2026-12-07T17:13:33.602Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "leetcode/0169-majority-element/0169-majority-element.py",
           "sha": "53150bc1174d0f403a918d35364fda57535013c4",
           "lastSyncedAt": "2026-10-31T13:27:30.592Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "215",
+      "title": "Kth Largest Element in an Array",
+      "slug": "kth-largest-element-in-an-array",
+      "problemName": "0215-kth-largest-element-in-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/kth-largest-element-in-an-array/",
+      "folderPath": "leetcode/0215-kth-largest-element-in-an-array/",
+      "readmePath": "leetcode/0215-kth-largest-element-in-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0215-kth-largest-element-in-an-array.py",
+          "path": "leetcode/0215-kth-largest-element-in-an-array/0215-kth-largest-element-in-an-array.py",
+          "sha": "d523096578ee329eeee8c40ca3c182e42d4b9a49",
+          "lastSyncedAt": "2026-12-07T17:13:33.602Z"
         }
       ]
     },
