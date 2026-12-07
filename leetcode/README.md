@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 69 | 24 | 37 | 8 |
+| 70 | 24 | 38 | 8 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-01 | 1 |
 | 2026-12-02 | 2 |
 | 2026-12-05 | 2 |
-| 2026-12-07 | 1 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 43 | 62% |
-| Two Pointers | 19 | 28% |
-| Hash Table | 15 | 22% |
+| Array | 44 | 63% |
+| Two Pointers | 19 | 27% |
+| Hash Table | 15 | 21% |
 | Linked List | 14 | 20% |
 | Stack | 14 | 20% |
 | Binary Search | 13 | 19% |
-| Sorting | 11 | 16% |
+| Sorting | 12 | 17% |
 | String | 9 | 13% |
 | Recursion | 7 | 10% |
 | Dynamic Programming | 6 | 9% |
@@ -50,7 +50,7 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 43 |
+| [Array](Topics/array/) | 44 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Search](Topics/binary-search/) | 13 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
@@ -59,13 +59,13 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 2 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
 | [Design](Topics/design/) | 3 |
-| [Divide and Conquer](Topics/divide-and-conquer/) | 3 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 16 |
-| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 2 |
+| [Heap (Priority Queue)](Topics/heap-priority-queue/) | 3 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
@@ -77,12 +77,12 @@ Contains topicwise list of solved problems.
 | [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Queue](Topics/queue/) | 3 |
-| [Quickselect](Topics/quickselect/) | 1 |
+| [Quickselect](Topics/quickselect/) | 2 |
 | [quicksort](Topics/quicksort/) | 0 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
-| [Sorting](Topics/sorting/) | 11 |
+| [Sorting](Topics/sorting/) | 12 |
 | [Stack](Topics/stack/) | 14 |
 | [String](Topics/string/) | 10 |
 | [Trie](Topics/trie/) | 1 |
