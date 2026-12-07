@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-03T08:28:10.451Z",
+  "updatedAt": "2026-12-07T16:48:57.544Z",
   "problems": [
     {
       "frontendId": "69",
@@ -112,6 +112,26 @@
           "path": "leetcode/0268-missing-number/0268-missing-number.py",
           "sha": "c6910a15cfaeccc810b5b4ea7295963d5a14404f",
           "lastSyncedAt": "2026-10-31T13:28:09.235Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "973",
+      "title": "K Closest Points to Origin",
+      "slug": "k-closest-points-to-origin",
+      "problemName": "0973-k-closest-points-to-origin",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/k-closest-points-to-origin/",
+      "folderPath": "leetcode/0973-k-closest-points-to-origin/",
+      "readmePath": "leetcode/0973-k-closest-points-to-origin/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0973-k-closest-points-to-origin.py",
+          "path": "leetcode/0973-k-closest-points-to-origin/0973-k-closest-points-to-origin.py",
+          "sha": "e442d574517e7ee6dbd996a88a1fd60cd476d1dc",
+          "lastSyncedAt": "2026-12-07T16:48:57.544Z"
         }
       ]
     }
