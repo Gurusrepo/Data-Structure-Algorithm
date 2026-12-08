@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "bucket-sort",
+    "name": "Bucket Sort",
+    "tagId": "61060"
+  },
+  "updatedAt": "2026-12-08T13:26:26.503Z",
+  "problems": [
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "leetcode/0692-top-k-frequent-words/",
+      "readmePath": "leetcode/0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0692-top-k-frequent-words.py",
+          "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
+          "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
+          "lastSyncedAt": "2026-12-08T13:26:26.503Z"
+        }
+      ]
+    }
+  ]
+}
