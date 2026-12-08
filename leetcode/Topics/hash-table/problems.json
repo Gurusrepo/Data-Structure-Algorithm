@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-05T17:31:20.724Z",
+  "updatedAt": "2026-12-08T13:26:26.503Z",
   "problems": [
     {
       "frontendId": "1",
@@ -324,6 +324,26 @@
           "path": "leetcode/0560-subarray-sum-equals-k/0560-subarray-sum-equals-k.py",
           "sha": "3a953455fc981748997edc27aa018d66530a77f7",
           "lastSyncedAt": "2026-10-31T13:26:22.899Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "leetcode/0692-top-k-frequent-words/",
+      "readmePath": "leetcode/0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0692-top-k-frequent-words.py",
+          "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
+          "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
+          "lastSyncedAt": "2026-12-08T13:26:26.503Z"
         }
       ]
     }
