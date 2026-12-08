@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-28T18:34:44.132Z",
+  "updatedAt": "2026-12-08T13:26:22.890Z",
   "problems": [
     {
       "frontendId": "14",
@@ -212,6 +212,26 @@
           "path": "leetcode/0443-string-compression/0443-string-compression.py",
           "sha": "ef09b738fc73e51f2c6688399b53188469bbed10",
           "lastSyncedAt": "2026-10-31T13:26:09.219Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "leetcode/0692-top-k-frequent-words/",
+      "readmePath": "leetcode/0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0692-top-k-frequent-words.py",
+          "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
+          "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
+          "lastSyncedAt": "2026-12-08T13:26:22.890Z"
         }
       ]
     }
