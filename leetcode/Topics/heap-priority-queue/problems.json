@@ -5,7 +5,7 @@
     "name": "Heap (Priority Queue)",
     "tagId": "61050"
   },
-  "updatedAt": "2026-12-07T17:13:33.602Z",
+  "updatedAt": "2026-12-08T13:26:26.503Z",
   "problems": [
     {
       "frontendId": "215",
@@ -44,6 +44,26 @@
           "path": "leetcode/0239-sliding-window-maximum/0239-sliding-window-maximum.py",
           "sha": "e288ce3fb9f3360cffd74273b67913e2e4de4207",
           "lastSyncedAt": "2026-10-31T13:23:38.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "692",
+      "title": "Top K Frequent Words",
+      "slug": "top-k-frequent-words",
+      "problemName": "0692-top-k-frequent-words",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/top-k-frequent-words/",
+      "folderPath": "leetcode/0692-top-k-frequent-words/",
+      "readmePath": "leetcode/0692-top-k-frequent-words/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0692-top-k-frequent-words.py",
+          "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
+          "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
+          "lastSyncedAt": "2026-12-08T13:26:26.503Z"
         }
       ]
     },
