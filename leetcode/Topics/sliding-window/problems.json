@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-10-31T13:23:38.892Z",
+  "updatedAt": "2026-12-10T14:20:08.289Z",
   "problems": [
     {
       "frontendId": "239",
@@ -24,6 +24,26 @@
           "path": "leetcode/0239-sliding-window-maximum/0239-sliding-window-maximum.py",
           "sha": "e288ce3fb9f3360cffd74273b67913e2e4de4207",
           "lastSyncedAt": "2026-10-31T13:23:38.892Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "658",
+      "title": "Find K Closest Elements",
+      "slug": "find-k-closest-elements",
+      "problemName": "0658-find-k-closest-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-k-closest-elements/",
+      "folderPath": "leetcode/0658-find-k-closest-elements/",
+      "readmePath": "leetcode/0658-find-k-closest-elements/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0658-find-k-closest-elements.py",
+          "path": "leetcode/0658-find-k-closest-elements/0658-find-k-closest-elements.py",
+          "sha": "c8cec0ffd2317e35888bcab5ad9a8b787cca8b02",
+          "lastSyncedAt": "2026-12-10T14:20:08.289Z"
         }
       ]
     }
