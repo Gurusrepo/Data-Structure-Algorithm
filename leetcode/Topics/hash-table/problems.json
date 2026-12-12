@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-08T13:47:53.249Z",
+  "updatedAt": "2026-12-12T05:56:19.952Z",
   "problems": [
     {
       "frontendId": "1",
@@ -44,6 +44,14 @@
           "path": "leetcode/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.py",
           "sha": "d6407c5eebddabc46f3f58fa583d4ed5cb1cffe6",
           "lastSyncedAt": "2026-11-28T18:34:44.132Z"
+        },
+        {
+          "language": "Python3",
+          "extension": ".py",
+          "filename": "0017-letter-combinations-of-a-phone-number.py",
+          "path": "leetcode/0017-letter-combinations-of-a-phone-number/0017-letter-combinations-of-a-phone-number.py",
+          "sha": "d6407c5eebddabc46f3f58fa583d4ed5cb1cffe6",
+          "lastSyncedAt": "2026-12-12T05:56:19.952Z"
         }
       ]
     },
