@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-12T23:08:35.261Z",
+  "updatedAt": "2026-12-13T20:27:36.247Z",
   "problems": [
     {
       "frontendId": "3",
@@ -220,6 +220,26 @@
           "path": "leetcode/0394-decode-string/0394-decode-string.py",
           "sha": "edeb5f3ee00d702351f6179c5e72014004d04181",
           "lastSyncedAt": "2026-10-31T13:22:44.927Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "424",
+      "title": "Longest Repeating Character Replacement",
+      "slug": "longest-repeating-character-replacement",
+      "problemName": "0424-longest-repeating-character-replacement",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/longest-repeating-character-replacement/",
+      "folderPath": "leetcode/0424-longest-repeating-character-replacement/",
+      "readmePath": "leetcode/0424-longest-repeating-character-replacement/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0424-longest-repeating-character-replacement.py",
+          "path": "leetcode/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
+          "sha": "23601250c5860964177d80c7e0616e5e52648eac",
+          "lastSyncedAt": "2026-12-13T20:27:36.247Z"
         }
       ]
     },
