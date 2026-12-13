@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-13T21:21:19.734Z",
+  "updatedAt": "2026-12-13T22:01:35.485Z",
   "problems": [
     {
       "frontendId": "3",
@@ -132,6 +132,26 @@
           "path": "leetcode/0032-longest-valid-parentheses/0032-longest-valid-parentheses.py",
           "sha": "ccd70a523ff97327f782dea66a05b8804df20b7a",
           "lastSyncedAt": "2026-10-31T13:22:26.999Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "leetcode/0076-minimum-window-substring/",
+      "readmePath": "leetcode/0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0076-minimum-window-substring.py",
+          "path": "leetcode/0076-minimum-window-substring/0076-minimum-window-substring.py",
+          "sha": "93ffebe2e1a4cc2025cd88f49382e3826c423c81",
+          "lastSyncedAt": "2026-12-13T22:01:35.485Z"
         }
       ]
     },
