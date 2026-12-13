@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-13T20:27:36.247Z",
+  "updatedAt": "2026-12-13T21:21:19.734Z",
   "problems": [
     {
       "frontendId": "3",
@@ -63,7 +63,7 @@
           "filename": "0424-longest-repeating-character-replacement.py",
           "path": "leetcode/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "23601250c5860964177d80c7e0616e5e52648eac",
-          "lastSyncedAt": "2026-12-13T20:27:36.247Z"
+          "lastSyncedAt": "2026-12-13T21:21:19.734Z"
         }
       ]
     },
