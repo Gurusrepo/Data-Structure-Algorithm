@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-13T21:21:19.734Z",
+  "updatedAt": "2026-12-13T22:01:35.485Z",
   "problems": [
     {
       "frontendId": "3",
@@ -24,6 +24,26 @@
           "path": "leetcode/0003-longest-substring-without-repeating-characters/0003-longest-substring-without-repeating-characters.py",
           "sha": "185edb956384b93a420107c3627b814286f3ce35",
           "lastSyncedAt": "2026-12-12T23:08:35.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "76",
+      "title": "Minimum Window Substring",
+      "slug": "minimum-window-substring",
+      "problemName": "0076-minimum-window-substring",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-window-substring/",
+      "folderPath": "leetcode/0076-minimum-window-substring/",
+      "readmePath": "leetcode/0076-minimum-window-substring/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0076-minimum-window-substring.py",
+          "path": "leetcode/0076-minimum-window-substring/0076-minimum-window-substring.py",
+          "sha": "93ffebe2e1a4cc2025cd88f49382e3826c423c81",
+          "lastSyncedAt": "2026-12-13T22:01:35.485Z"
         }
       ]
     },
