@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 73 | 24 | 41 | 8 |
+| 74 | 24 | 42 | 8 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 37 |
+| 2 days | 7 days | 38 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-27 | 3 |
 | 2026-10-28 | 1 |
 | 2026-10-29 | 1 |
 | 2026-11-17 | 3 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-08 | 1 |
 | 2026-12-10 | 1 |
 | 2026-12-13 | 1 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 63% |
+| Array | 46 | 62% |
 | Two Pointers | 20 | 27% |
-| Hash Table | 17 | 23% |
+| Hash Table | 18 | 24% |
 | Binary Search | 14 | 19% |
 | Linked List | 14 | 19% |
 | Sorting | 14 | 19% |
 | Stack | 14 | 19% |
-| String | 11 | 15% |
-| Recursion | 7 | 10% |
+| String | 12 | 16% |
+| Recursion | 7 | 9% |
 | Dynamic Programming | 6 | 8% |
 
 ## Topics
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 18 |
+| [Hash Table](Topics/hash-table/) | 19 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -82,10 +82,10 @@ Contains topicwise list of solved problems.
 | [quicksort](Topics/quicksort/) | 0 |
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 7 |
-| [Sliding Window](Topics/sliding-window/) | 3 |
+| [Sliding Window](Topics/sliding-window/) | 4 |
 | [Sorting](Topics/sorting/) | 14 |
 | [Stack](Topics/stack/) | 14 |
-| [String](Topics/string/) | 12 |
+| [String](Topics/string/) | 13 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 20 |
 <!---LeetHub Summary End-->
