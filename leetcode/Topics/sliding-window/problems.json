@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-13T22:01:35.485Z",
+  "updatedAt": "2026-12-14T00:08:35.034Z",
   "problems": [
     {
       "frontendId": "3",
@@ -84,6 +84,26 @@
           "path": "leetcode/0424-longest-repeating-character-replacement/0424-longest-repeating-character-replacement.py",
           "sha": "23601250c5860964177d80c7e0616e5e52648eac",
           "lastSyncedAt": "2026-12-13T21:21:19.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "438",
+      "title": "Find All Anagrams in a String",
+      "slug": "find-all-anagrams-in-a-string",
+      "problemName": "0438-find-all-anagrams-in-a-string",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-all-anagrams-in-a-string/",
+      "folderPath": "leetcode/0438-find-all-anagrams-in-a-string/",
+      "readmePath": "leetcode/0438-find-all-anagrams-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0438-find-all-anagrams-in-a-string.py",
+          "path": "leetcode/0438-find-all-anagrams-in-a-string/0438-find-all-anagrams-in-a-string.py",
+          "sha": "9b131419bc40b982d2a52643320a78378f62d9b2",
+          "lastSyncedAt": "2026-12-14T00:08:35.034Z"
         }
       ]
     },
