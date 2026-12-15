@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-07T16:48:57.544Z",
+  "updatedAt": "2026-12-15T18:27:36.608Z",
   "problems": [
+    {
+      "frontendId": "9",
+      "title": "Palindrome Number",
+      "slug": "palindrome-number",
+      "problemName": "0009-palindrome-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/palindrome-number/",
+      "folderPath": "leetcode/0009-palindrome-number/",
+      "readmePath": "leetcode/0009-palindrome-number/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0009-palindrome-number.py",
+          "path": "leetcode/0009-palindrome-number/0009-palindrome-number.py",
+          "sha": "606f7023c91a55573f6b0cbdcb0085db6387c5a4",
+          "lastSyncedAt": "2026-12-15T18:27:36.608Z"
+        }
+      ]
+    },
     {
       "frontendId": "69",
       "title": "Sqrt(x)",
