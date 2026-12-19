@@ -5,7 +5,7 @@
     "name": "Depth-First Search",
     "tagId": "21"
   },
-  "updatedAt": "2026-12-19T05:06:03.261Z",
+  "updatedAt": "2026-12-19T05:09:25.251Z",
   "problems": [
     {
       "frontendId": "94",
@@ -24,6 +24,26 @@
           "path": "leetcode/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.py",
           "sha": "157e56e38a496ac31815de68b6c77fc6725e6679",
           "lastSyncedAt": "2026-12-19T05:06:03.261Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "144",
+      "title": "Binary Tree Preorder Traversal",
+      "slug": "binary-tree-preorder-traversal",
+      "problemName": "0144-binary-tree-preorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-preorder-traversal/",
+      "folderPath": "leetcode/0144-binary-tree-preorder-traversal/",
+      "readmePath": "leetcode/0144-binary-tree-preorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0144-binary-tree-preorder-traversal.py",
+          "path": "leetcode/0144-binary-tree-preorder-traversal/0144-binary-tree-preorder-traversal.py",
+          "sha": "4773f62f0e125e3816a571c5c535a1a480a0e6bb",
+          "lastSyncedAt": "2026-12-19T05:09:25.251Z"
         }
       ]
     }
