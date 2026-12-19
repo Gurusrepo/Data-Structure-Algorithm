@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-14T00:08:35.034Z",
+  "updatedAt": "2026-12-19T09:22:54.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -132,6 +132,26 @@
           "path": "leetcode/0076-minimum-window-substring/0076-minimum-window-substring.py",
           "sha": "93ffebe2e1a4cc2025cd88f49382e3826c423c81",
           "lastSyncedAt": "2026-12-13T22:01:35.485Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "path": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "sha": "ee7ea69be52f5eebe42af2f4a989ef0daa30b79c",
+          "lastSyncedAt": "2026-12-19T09:22:54.940Z"
         }
       ]
     },
