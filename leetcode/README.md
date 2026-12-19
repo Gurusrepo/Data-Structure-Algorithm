@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 76 | 24 | 43 | 9 |
+| 78 | 26 | 43 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 7 days | 38 |
+| 1 days | 7 days | 40 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-10-28 | 1 |
-| 2026-10-29 | 1 |
 | 2026-11-17 | 3 |
 | 2026-11-18 | 2 |
 | 2026-11-23 | 3 |
@@ -29,21 +27,23 @@ Contains topicwise list of solved problems.
 | 2026-12-10 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 3 |
+| 2026-12-15 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 46 | 61% |
+| Array | 46 | 59% |
 | Hash Table | 20 | 26% |
 | Two Pointers | 20 | 26% |
+| Stack | 15 | 19% |
 | Binary Search | 14 | 18% |
 | Linked List | 14 | 18% |
 | Sorting | 14 | 18% |
-| Stack | 14 | 18% |
 | String | 14 | 18% |
+| Math | 7 | 9% |
 | Recursion | 7 | 9% |
-| Dynamic Programming | 6 | 8% |
 
 ## Topics
 
@@ -53,12 +53,14 @@ Contains topicwise list of solved problems.
 | [Array](Topics/array/) | 46 |
 | [Backtracking](Topics/backtracking/) | 5 |
 | [Binary Search](Topics/binary-search/) | 14 |
+| [Binary Tree](Topics/binary-tree/) | 1 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Bucket Sort](Topics/bucket-sort/) | 1 |
 | [Counting](Topics/counting/) | 3 |
 | [Dancing Links](Topics/dancing-links/) | 1 |
+| [Depth-First Search](Topics/depth-first-search/) | 1 |
 | [Design](Topics/design/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 4 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 6 |
@@ -70,7 +72,7 @@ Contains topicwise list of solved problems.
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
 | [Linked List](Topics/linked-list/) | 14 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 7 |
 | [Matrix](Topics/matrix/) | 2 |
 | [Monotonic Queue](Topics/monotonic-queue/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 5 |
@@ -84,8 +86,9 @@ Contains topicwise list of solved problems.
 | [Recursion](Topics/recursion/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
 | [Sorting](Topics/sorting/) | 14 |
-| [Stack](Topics/stack/) | 14 |
+| [Stack](Topics/stack/) | 15 |
 | [String](Topics/string/) | 15 |
+| [Tree](Topics/tree/) | 1 |
 | [Trie](Topics/trie/) | 2 |
 | [Two Pointers](Topics/two-pointers/) | 20 |
 <!---LeetHub Summary End-->
