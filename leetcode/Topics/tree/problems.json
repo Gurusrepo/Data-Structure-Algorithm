@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "tree",
+    "name": "Tree",
+    "tagId": "20"
+  },
+  "updatedAt": "2026-12-19T05:06:03.261Z",
+  "problems": [
+    {
+      "frontendId": "94",
+      "title": "Binary Tree Inorder Traversal",
+      "slug": "binary-tree-inorder-traversal",
+      "problemName": "0094-binary-tree-inorder-traversal",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/",
+      "folderPath": "leetcode/0094-binary-tree-inorder-traversal/",
+      "readmePath": "leetcode/0094-binary-tree-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0094-binary-tree-inorder-traversal.py",
+          "path": "leetcode/0094-binary-tree-inorder-traversal/0094-binary-tree-inorder-traversal.py",
+          "sha": "157e56e38a496ac31815de68b6c77fc6725e6679",
+          "lastSyncedAt": "2026-12-19T05:06:03.261Z"
+        }
+      ]
+    }
+  ]
+}
