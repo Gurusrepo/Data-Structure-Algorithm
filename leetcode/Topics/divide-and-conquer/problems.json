@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-19T09:22:54.940Z",
+  "updatedAt": "2026-12-19T11:24:39.602Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
           "sha": "ee7ea69be52f5eebe42af2f4a989ef0daa30b79c",
           "lastSyncedAt": "2026-12-19T09:22:54.940Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "106",
+      "title": "Construct Binary Tree from Inorder and Postorder Traversal",
+      "slug": "construct-binary-tree-from-inorder-and-postorder-traversal",
+      "problemName": "0106-construct-binary-tree-from-inorder-and-postorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/",
+      "folderPath": "leetcode/0106-construct-binary-tree-from-inorder-and-postorder-traversal/",
+      "readmePath": "leetcode/0106-construct-binary-tree-from-inorder-and-postorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0106-construct-binary-tree-from-inorder-and-postorder-traversal.py",
+          "path": "leetcode/0106-construct-binary-tree-from-inorder-and-postorder-traversal/0106-construct-binary-tree-from-inorder-and-postorder-traversal.py",
+          "sha": "38d311ecf26690ad49d09789dd2ecb080a205268",
+          "lastSyncedAt": "2026-12-19T11:24:39.602Z"
         }
       ]
     },
