@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-10T14:20:08.289Z",
+  "updatedAt": "2026-12-19T09:22:54.940Z",
   "problems": [
     {
       "frontendId": "1",
@@ -392,6 +392,26 @@
           "path": "leetcode/0084-largest-rectangle-in-histogram/0084-largest-rectangle-in-histogram.py",
           "sha": "9c2623d087a691c5aa79bce50c67674641cf2cf8",
           "lastSyncedAt": "2026-10-31T13:23:58.838Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "path": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "sha": "ee7ea69be52f5eebe42af2f4a989ef0daa30b79c",
+          "lastSyncedAt": "2026-12-19T09:22:54.940Z"
         }
       ]
     },
