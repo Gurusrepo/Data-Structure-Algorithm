@@ -5,7 +5,7 @@
     "name": "Divide and Conquer",
     "tagId": "12"
   },
-  "updatedAt": "2026-12-07T17:13:33.602Z",
+  "updatedAt": "2026-12-19T09:22:54.940Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "leetcode/0053-maximum-subarray/0053-maximum-subarray.py",
           "sha": "79593eee86773eea39856cf16177ba727ac72e26",
           "lastSyncedAt": "2026-10-31T13:27:04.800Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "105",
+      "title": "Construct Binary Tree from Preorder and Inorder Traversal",
+      "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
+      "problemName": "0105-construct-binary-tree-from-preorder-and-inorder-traversal",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "folderPath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/",
+      "readmePath": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "path": "leetcode/0105-construct-binary-tree-from-preorder-and-inorder-traversal/0105-construct-binary-tree-from-preorder-and-inorder-traversal.py",
+          "sha": "ee7ea69be52f5eebe42af2f4a989ef0daa30b79c",
+          "lastSyncedAt": "2026-12-19T09:22:54.940Z"
         }
       ]
     },
