@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-14T00:08:35.034Z",
+  "updatedAt": "2026-12-22T18:37:32.746Z",
   "problems": [
     {
       "frontendId": "3",
@@ -320,6 +320,26 @@
           "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
           "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
           "lastSyncedAt": "2026-12-08T13:47:53.249Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1002",
+      "title": "Find Common Characters",
+      "slug": "find-common-characters",
+      "problemName": "1002-find-common-characters",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-common-characters/",
+      "folderPath": "leetcode/1002-find-common-characters/",
+      "readmePath": "leetcode/1002-find-common-characters/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1002-find-common-characters.py",
+          "path": "leetcode/1002-find-common-characters/1002-find-common-characters.py",
+          "sha": "dd8debabb1611aa3155cbf4d582677abb9a6abad",
+          "lastSyncedAt": "2026-12-22T18:37:32.746Z"
         }
       ]
     }
