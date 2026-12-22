@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 82 | 28 | 45 | 9 |
+| 83 | 29 | 45 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 7 days | 40 |
+| 1 days | 7 days | 41 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-17 | 3 |
 | 2026-11-18 | 2 |
 | 2026-11-23 | 3 |
 | 2026-11-27 | 1 |
@@ -29,30 +28,31 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 3 |
 | 2026-12-15 | 1 |
 | 2026-12-19 | 5 |
+| 2026-12-22 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 48 | 59% |
-| Hash Table | 22 | 27% |
-| Two Pointers | 20 | 24% |
-| Stack | 17 | 21% |
-| Binary Search | 14 | 17% |
+| Array | 49 | 59% |
+| Hash Table | 23 | 28% |
+| Two Pointers | 21 | 25% |
+| Stack | 17 | 20% |
+| Binary Search | 15 | 18% |
+| Sorting | 15 | 18% |
 | Linked List | 14 | 17% |
-| Sorting | 14 | 17% |
 | String | 14 | 17% |
-| Math | 7 | 9% |
-| Recursion | 7 | 9% |
+| Math | 7 | 8% |
+| Recursion | 7 | 8% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 48 |
+| [Array](Topics/array/) | 49 |
 | [Backtracking](Topics/backtracking/) | 5 |
-| [Binary Search](Topics/binary-search/) | 14 |
+| [Binary Search](Topics/binary-search/) | 15 |
 | [Binary Tree](Topics/binary-tree/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 23 |
+| [Hash Table](Topics/hash-table/) | 24 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -85,10 +85,10 @@ Contains topicwise list of solved problems.
 | [Range Minimum/Maximum Query](Topics/range-minimum-maximum-query/) | 2 |
 | [Recursion](Topics/recursion/) | 7 |
 | [Sliding Window](Topics/sliding-window/) | 6 |
-| [Sorting](Topics/sorting/) | 14 |
+| [Sorting](Topics/sorting/) | 15 |
 | [Stack](Topics/stack/) | 17 |
 | [String](Topics/string/) | 15 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 20 |
+| [Two Pointers](Topics/two-pointers/) | 21 |
 <!---LeetHub Summary End-->
