@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-23T08:56:02.929Z",
+  "updatedAt": "2026-12-23T09:01:20.787Z",
   "problems": [
     {
       "frontendId": "1",
@@ -512,6 +512,26 @@
           "path": "leetcode/1002-find-common-characters/1002-find-common-characters.py",
           "sha": "dd8debabb1611aa3155cbf4d582677abb9a6abad",
           "lastSyncedAt": "2026-12-23T08:56:02.929Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2215",
+      "title": "Find the Difference of Two Arrays",
+      "slug": "find-the-difference-of-two-arrays",
+      "problemName": "2215-find-the-difference-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference-of-two-arrays/",
+      "folderPath": "leetcode/2215-find-the-difference-of-two-arrays/",
+      "readmePath": "leetcode/2215-find-the-difference-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2215-find-the-difference-of-two-arrays.py",
+          "path": "leetcode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.py",
+          "sha": "6f35b2d2ccb3090d80066a1f33c884394b3f1036",
+          "lastSyncedAt": "2026-12-23T09:01:20.787Z"
         }
       ]
     }
