@@ -5,7 +5,7 @@
     "name": "Counting",
     "tagId": "61062"
   },
-  "updatedAt": "2026-12-08T13:47:53.249Z",
+  "updatedAt": "2026-12-23T09:22:36.998Z",
   "problems": [
     {
       "frontendId": "169",
@@ -64,6 +64,26 @@
           "path": "leetcode/0692-top-k-frequent-words/0692-top-k-frequent-words.py",
           "sha": "e2d813e80d474e304991e6da9abf8fb5423a71a2",
           "lastSyncedAt": "2026-12-08T13:47:53.249Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2248",
+      "title": "Intersection of Multiple Arrays",
+      "slug": "intersection-of-multiple-arrays",
+      "problemName": "2248-intersection-of-multiple-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/intersection-of-multiple-arrays/",
+      "folderPath": "leetcode/2248-intersection-of-multiple-arrays/",
+      "readmePath": "leetcode/2248-intersection-of-multiple-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2248-intersection-of-multiple-arrays.py",
+          "path": "leetcode/2248-intersection-of-multiple-arrays/2248-intersection-of-multiple-arrays.py",
+          "sha": "25370d79ca2a5d593130e6c9aa96e466fb1e2373",
+          "lastSyncedAt": "2026-12-23T09:22:36.998Z"
         }
       ]
     }
