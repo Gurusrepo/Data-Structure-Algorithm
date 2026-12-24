@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-22T17:46:39.592Z",
+  "updatedAt": "2026-12-24T17:12:30.954Z",
   "problems": [
     {
       "frontendId": "33",
@@ -304,6 +304,26 @@
           "path": "leetcode/2089-find-target-indices-after-sorting-array/2089-find-target-indices-after-sorting-array.py",
           "sha": "cc6e019e1c9d8ba39ef0bac3eb14b13d5a76dec0",
           "lastSyncedAt": "2026-10-31T13:24:27.644Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2540",
+      "title": "Minimum Common Value",
+      "slug": "minimum-common-value",
+      "problemName": "2540-minimum-common-value",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-common-value/",
+      "folderPath": "leetcode/2540-minimum-common-value/",
+      "readmePath": "leetcode/2540-minimum-common-value/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "2540-minimum-common-value.py",
+          "path": "leetcode/2540-minimum-common-value/2540-minimum-common-value.py",
+          "sha": "4f016caa1a8fb2d6d7a6a9ffa39447011a88d2c9",
+          "lastSyncedAt": "2026-12-24T17:12:30.954Z"
         }
       ]
     }
