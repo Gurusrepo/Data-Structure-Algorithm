@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 86 | 32 | 45 | 9 |
+| 87 | 33 | 45 | 9 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 7 days | 42 |
+| 3 days | 7 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-23 | 3 |
 | 2026-11-27 | 1 |
 | 2026-12-01 | 1 |
 | 2026-12-02 | 2 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-19 | 5 |
 | 2026-12-22 | 1 |
 | 2026-12-23 | 3 |
+| 2026-12-24 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 52 | 60% |
-| Hash Table | 26 | 30% |
-| Two Pointers | 21 | 24% |
+| Array | 53 | 61% |
+| Hash Table | 27 | 31% |
+| Two Pointers | 22 | 25% |
 | Stack | 17 | 20% |
-| Sorting | 16 | 19% |
-| Binary Search | 15 | 17% |
+| Binary Search | 16 | 18% |
+| Sorting | 16 | 18% |
 | String | 15 | 17% |
 | Linked List | 14 | 16% |
 | Math | 7 | 8% |
@@ -50,9 +50,9 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 52 |
+| [Array](Topics/array/) | 53 |
 | [Backtracking](Topics/backtracking/) | 5 |
-| [Binary Search](Topics/binary-search/) | 15 |
+| [Binary Search](Topics/binary-search/) | 16 |
 | [Binary Tree](Topics/binary-tree/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 2 |
 | [Geometry](Topics/geometry/) | 1 |
 | [Greedy](Topics/greedy/) | 2 |
-| [Hash Table](Topics/hash-table/) | 27 |
+| [Hash Table](Topics/hash-table/) | 28 |
 | [Heap (Priority Queue)](Topics/heap-priority-queue/) | 5 |
 | [Interactive](Topics/interactive/) | 1 |
 | [K-D Tree](Topics/k-d-tree/) | 1 |
@@ -90,5 +90,5 @@ Contains topicwise list of solved problems.
 | [String](Topics/string/) | 16 |
 | [Tree](Topics/tree/) | 5 |
 | [Trie](Topics/trie/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 21 |
+| [Two Pointers](Topics/two-pointers/) | 22 |
 <!---LeetHub Summary End-->
