@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-12-23T09:29:33.026Z",
+  "updatedAt": "2026-12-26T17:04:14.092Z",
   "problems": [
     {
       "frontendId": "15",
@@ -24,6 +24,26 @@
           "path": "leetcode/0015-3sum/0015-3sum.py",
           "sha": "888483d2610bc73f48a5326b4b6f3b0b23c3c0bb",
           "lastSyncedAt": "2026-10-31T13:25:30.038Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "47",
+      "title": "Permutations II",
+      "slug": "permutations-ii",
+      "problemName": "0047-permutations-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/permutations-ii/",
+      "folderPath": "leetcode/0047-permutations-ii/",
+      "readmePath": "leetcode/0047-permutations-ii/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0047-permutations-ii.py",
+          "path": "leetcode/0047-permutations-ii/0047-permutations-ii.py",
+          "sha": "6e8e4726ab5a8dc40d80a6b9fc56127c6055d074",
+          "lastSyncedAt": "2026-12-26T17:04:14.092Z"
         }
       ]
     },
